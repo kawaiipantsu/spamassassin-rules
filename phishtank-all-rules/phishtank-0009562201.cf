@@ -1,0 +1,28 @@
+##  ____  _     _     _   _____           _      ____        _
+## |  _ \| |__ (_)___| |_|_   _|_ _ _ __ | | __ |  _ \ _   _| | ___
+## | |_) | '_ \| / __| '_ \| |/ _` | '_ \| |/ / | |_) | | | | |/ _ \
+## |  __/| | | | \__ \ | | | | (_| | | | |   <  |  _ <| |_| | |  __/
+## |_|   |_| |_|_|___/_| |_|_|\__,_|_| |_|_|\_\ |_| \_\\__,_|_|\___|
+##
+## Rule ID.......: PHISHTANK_0009562201
+## PhishTank URL.: http://www.phishtank.com/phish_detail.php?phish_id=9562201
+## Submitted.....: 2026-11-19T15:38:44+00:00
+## 
+## DEFAULT MATCH RULE
+uri		PHISHTANK_0009562201_MATCH	/kontabontang1794263724204\.0480074\.misitiohostgator\.com\/FEEDO5\/home\/fi\-phone\.php/
+score		PHISHTANK_0009562201_MATCH	5.0
+describe	PHISHTANK_0009562201_MATCH	Phishtank ID 9562201 (Other) 
+
+## VALIDATED RULE
+meta		__PHISHTANK_0009562201_VALCHECK	(1*1) > 0
+meta		PHISHTANK_0009562201_VALIDATED	PHISHTANK_0009562201_MATCH && __PHISHTANK_0009562201_VALCHECK
+score		PHISHTANK_0009562201_VALIDATED	2.0
+describe	PHISHTANK_0009562201_VALIDATED	Validated phishing url
+
+## ACTIVE/ONLINE RULE
+meta		__PHISHTANK_0009562201_ONCHECK	(1*1) > 0
+meta		PHISHTANK_0009562201_ONLINE	PHISHTANK_0009562201_MATCH && __PHISHTANK_0009562201_ONCHECK
+score		PHISHTANK_0009562201_ONLINE	2.0
+describe	PHISHTANK_0009562201_ONLINE	Phishing URL still online
+
+##
