@@ -1,0 +1,28 @@
+##  ____  _     _     _   _____           _      ____        _
+## |  _ \| |__ (_)___| |_|_   _|_ _ _ __ | | __ |  _ \ _   _| | ___
+## | |_) | '_ \| / __| '_ \| |/ _` | '_ \| |/ / | |_) | | | | |/ _ \
+## |  __/| | | | \__ \ | | | | (_| | | | |   <  |  _ <| |_| | |  __/
+## |_|   |_| |_|_|___/_| |_|_|\__,_|_| |_|_|\_\ |_| \_\\__,_|_|\___|
+##
+## Rule ID.......: PHISHTANK_0009567041
+## PhishTank URL.: http://www.phishtank.com/phish_detail.php?phish_id=9567041
+## Submitted.....: 2026-11-30T05:39:13+00:00
+## 
+## DEFAULT MATCH RULE
+uri		PHISHTANK_0009567041_MATCH	/allegro\.stor9ew129121\.buzz/
+score		PHISHTANK_0009567041_MATCH	5.0
+describe	PHISHTANK_0009567041_MATCH	Phishtank ID 9567041 (Allegro) 
+
+## VALIDATED RULE
+meta		__PHISHTANK_0009567041_VALCHECK	(1*1) > 0
+meta		PHISHTANK_0009567041_VALIDATED	PHISHTANK_0009567041_MATCH && __PHISHTANK_0009567041_VALCHECK
+score		PHISHTANK_0009567041_VALIDATED	2.0
+describe	PHISHTANK_0009567041_VALIDATED	Validated phishing url
+
+## ACTIVE/ONLINE RULE
+meta		__PHISHTANK_0009567041_ONCHECK	(1*1) > 0
+meta		PHISHTANK_0009567041_ONLINE	PHISHTANK_0009567041_MATCH && __PHISHTANK_0009567041_ONCHECK
+score		PHISHTANK_0009567041_ONLINE	2.0
+describe	PHISHTANK_0009567041_ONLINE	Phishing URL still online
+
+##
