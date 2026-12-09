@@ -1,0 +1,28 @@
+##  ____  _     _     _   _____           _      ____        _
+## |  _ \| |__ (_)___| |_|_   _|_ _ _ __ | | __ |  _ \ _   _| | ___
+## | |_) | '_ \| / __| '_ \| |/ _` | '_ \| |/ / | |_) | | | | |/ _ \
+## |  __/| | | | \__ \ | | | | (_| | | | |   <  |  _ <| |_| | |  __/
+## |_|   |_| |_|_|___/_| |_|_|\__,_|_| |_|_|\_\ |_| \_\\__,_|_|\___|
+##
+## Rule ID.......: PHISHTANK_0009569472
+## PhishTank URL.: http://www.phishtank.com/phish_detail.php?phish_id=9569472
+## Submitted.....: 2026-12-04T07:41:31+00:00
+## 
+## DEFAULT MATCH RULE
+uri		PHISHTANK_0009569472_MATCH	/allegro\.dougkl129120f91\.casa\/oferta\/apple\-iphone\-14\-pro\-max\-256\-gb/
+score		PHISHTANK_0009569472_MATCH	5.0
+describe	PHISHTANK_0009569472_MATCH	Phishtank ID 9569472 (Allegro) 
+
+## VALIDATED RULE
+meta		__PHISHTANK_0009569472_VALCHECK	(1*1) > 0
+meta		PHISHTANK_0009569472_VALIDATED	PHISHTANK_0009569472_MATCH && __PHISHTANK_0009569472_VALCHECK
+score		PHISHTANK_0009569472_VALIDATED	2.0
+describe	PHISHTANK_0009569472_VALIDATED	Validated phishing url
+
+## ACTIVE/ONLINE RULE
+meta		__PHISHTANK_0009569472_ONCHECK	(1*1) > 0
+meta		PHISHTANK_0009569472_ONLINE	PHISHTANK_0009569472_MATCH && __PHISHTANK_0009569472_ONCHECK
+score		PHISHTANK_0009569472_ONLINE	2.0
+describe	PHISHTANK_0009569472_ONLINE	Phishing URL still online
+
+##
