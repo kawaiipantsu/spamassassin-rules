@@ -1,0 +1,28 @@
+##  ____  _     _     _   _____           _      ____        _
+## |  _ \| |__ (_)___| |_|_   _|_ _ _ __ | | __ |  _ \ _   _| | ___
+## | |_) | '_ \| / __| '_ \| |/ _` | '_ \| |/ / | |_) | | | | |/ _ \
+## |  __/| | | | \__ \ | | | | (_| | | | |   <  |  _ <| |_| | |  __/
+## |_|   |_| |_|_|___/_| |_|_|\__,_|_| |_|_|\_\ |_| \_\\__,_|_|\___|
+##
+## Rule ID.......: PHISHTANK_0009573157
+## PhishTank URL.: http://www.phishtank.com/phish_detail.php?phish_id=9573157
+## Submitted.....: 2026-12-11T01:06:31+00:00
+## 
+## DEFAULT MATCH RULE
+uri		PHISHTANK_0009573157_MATCH	/allegro\.pl\-playstation\-5\-z\-padem\-1tb\-ssd\.cfd/
+score		PHISHTANK_0009573157_MATCH	5.0
+describe	PHISHTANK_0009573157_MATCH	Phishtank ID 9573157 (Allegro) 
+
+## VALIDATED RULE
+meta		__PHISHTANK_0009573157_VALCHECK	(1*1) > 0
+meta		PHISHTANK_0009573157_VALIDATED	PHISHTANK_0009573157_MATCH && __PHISHTANK_0009573157_VALCHECK
+score		PHISHTANK_0009573157_VALIDATED	2.0
+describe	PHISHTANK_0009573157_VALIDATED	Validated phishing url
+
+## ACTIVE/ONLINE RULE
+meta		__PHISHTANK_0009573157_ONCHECK	(1*1) > 0
+meta		PHISHTANK_0009573157_ONLINE	PHISHTANK_0009573157_MATCH && __PHISHTANK_0009573157_ONCHECK
+score		PHISHTANK_0009573157_ONLINE	2.0
+describe	PHISHTANK_0009573157_ONLINE	Phishing URL still online
+
+##
